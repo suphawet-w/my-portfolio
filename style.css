@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    list-style: none;
+    line-height: 1.6;
+}
+
+nav ul.menu{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+}
+
+nav ul.menu li a {
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+nav ul.menu li a:hover {
+    text-decoration: underline;
+    cursor: url('images/custom-cursor.png'), pointer; /* cursor custom */
+}
+
+section {
+    padding: 200px 20px;
+}
+
+.header{
+    text-align: center;
+}
+
+.about-me{
+    padding-top: 20px;
+    text-align:center;
+}
+
+.while{
+    background: #ffffff;
+    color: #0D1117; 
+    text-align:center;
+}
+
+.black{
+    background: #0D1117;
+    color: #ffffff; 
+    text-align:center;
+}
