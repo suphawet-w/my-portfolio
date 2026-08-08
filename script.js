@@ -1,1 +1,4 @@
-console.log("Hello World!")
+/*document.querySelector('.config-icon')
+  .addEventListener('click', () => {
+    alert('Config icon clicked!');
+});*/

@@ -3,10 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Learn Git</title>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1>Hello World</h1>
-    <p>This is home page</p>
+    <!-- Menu -->
+    <nav>
+    <ul class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#personal">Personal Information</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    </nav>
+
+    <!-- Home -->
+    <section class="hero" id="home">   
+        <div class="home-content">
+            <h1>Welcome to My Portfolio</h1>
+            <p class="subtitle">Suphawet Waiyawut</p>
+        </div>      
+    </section>
+
+    <!-- About me -->
+    <section class="about-me" id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <img src="Image/uniform.png" alt="Profile Picture" class="profile-icon">
+            <p style="color: #666; margin-top: 0.5rem;">Hello, I'm <strong>Suphawet Waiyawut </strong>this are <a href="#projects">projects </a>I created during my studies.  
+            </p>
+        </div>      
+    </section>
+
+    <!-- Personal Information -->  
+    <section class="black" id="personal">
+        <div class="container">
+            <h2>Personal Information</h2>
+                <ul>
+                    <li>Name: Suphawet Waiyawut</li>
+                    <li>Email: su150747@gmail.com</li>
+                    <li>Location: ...</li>
+                </ul>
+        </div>
+    
+    </section>
+
+    <!-- Education -->
+    <section class="white" id="education">
+        <div class="container">
+            <h2>Education</h2>
+            <div class="card">
+            <h3 style="color: #667eea; margin-bottom: 1rem;">
+                <i class="fas fa-school"></i> High School
+            </h3>
+            <h4>Phichai School</h4>
+            <p style="color: #666; margin-top: 0.5rem;">Completed secondary education with focus on science and mathematics</p>
+        </div>
+        </div>       
+    </section>
+
+    <!-- Projects -->
+    <section class="black" id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-info">
+                    <h3 style="color: #667eea; margin-bottom: 1rem;">
+                        <i class="fas fa-code"></i> Project Java
+                    </h3>
+                    <p style="margin-bottom: 1rem;">Description of your first project...</p>
+                    <a href="https://github.com/suphawet-w" target="_blank" class="project-link">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>           
+        </div>
+     </section>
+
+    <!-- Contact -->
+    <section class="white" id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p style="color: #666; margin-top: 0.5rem;"> You can contact me through these platforms. </p>
+            <div class="contact-grid">           
+                <a href="https://github.com/suphawet-w" target="_blank" class="contact-item">
+                    <i class="fab fa-github"></i>
+                    <h3>GitHub</h3>
+                    <p> Check out my repositories </p>
+                </a>
+            </div>
+        </div>   
+    </section>
+
+    <script src="script.js"></script>
 </body>
 </html>
